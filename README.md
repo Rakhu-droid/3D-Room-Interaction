@@ -14,6 +14,8 @@ Changing colors of wall
 
 // Input and managing selections
 
+Create Empty GameObject and attach SelectionManager.cs
+
 Create a Canvas (Screen Space - Overlay) named UI.
 
 Add a Panel 
