@@ -3,7 +3,9 @@ Made with Unity3D
 
 Changing colors of wall 
 
-** Open SampleScene for demo **
+
+**** Open SampleScene for demo ****
+
 
 1. Create Empty cube object
 2. Attach WallSelectable Script to cube 
