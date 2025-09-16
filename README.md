@@ -3,6 +3,8 @@ Made with Unity3D
 
 Changing colors of wall 
 
+** Open SampleScene for demo **
+
 1. Create Empty cube object
 2. Attach WallSelectable Script to cube 
 3. Create a new material and assign that material to your cube object
